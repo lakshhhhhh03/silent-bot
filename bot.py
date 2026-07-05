@@ -1,4 +1,3 @@
-cat << 'EOF' > bot.py
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
@@ -70,4 +69,3 @@ except:
 
 print("Bot is running successfully with new token...")
 bot.infinity_polling()
-EOF
